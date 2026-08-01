@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+dist/
+build/
+*.log
+npm-debug.*
+*.orig.*
+web-build/
+.DS_Store
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.local
